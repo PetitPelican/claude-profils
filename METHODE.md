@@ -58,7 +58,7 @@ l'étage 2** : tous les agents se croiraient CTO.
 | lit | son projet | tout l'atelier, selon ses droits |
 | écrit | son lot, sa copie du code | son dossier ; dans un projet servi, **son carnet seulement** |
 | se monte par | `harnais adopte --equipe` | `harnais adopte` dans son dossier, puis sa fiche importée |
-| fiches | `ops` `po` `qa` `dev` `bi` | `cto` `harness` `designer` `juriste` `comptable` `hacker` |
+| fiches | `ops` `po` `qa` `dev` `bi` `graphiste-donnees` | `cto` `harness` `designer` `juriste` `comptable` `hacker` |
 
 **Attention au mot « expert », il sert deux fois.** La famille ci-dessus est
 une question de **place** (qui sert qui). La variable `HARNAIS_PROFIL=expert`

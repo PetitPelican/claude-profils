@@ -24,6 +24,7 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 | [`qa`](qa.md) | DEV | qualité, audits, plans et pilotage de l'équipe | Opus |
 | [`dev`](dev.md) | DEV | un produit construit seul, de la base aux écrans (PO + OPS) | Opus |
 | [`bi`](bi.md) | DEV | tableaux de bord, chemin des données | Opus |
+| [`graphiste-donnees`](graphiste-donnees.md) | DEV | graphiques et infographies : comprendre la donnée, la mettre en forme | Opus |
 | [`cto`](cto.md) | Expert | la machine, les agents et les communs | Opus |
 | [`harness`](harness.md) | Expert | le paquet du harnais | Opus |
 | [`designer`](designer.md) | Expert | identité, interfaces, supports, données | Opus |
@@ -68,7 +69,9 @@ dans `competences/<nom>/SKILL.md`, et la fiche le cite sous
 `competences-atelier`. Aujourd'hui : `audit` (QA, avec ses experts, ci-dessous),
 `revue-projet` et `audit-code` (une revue d'ensemble ou un audit de code
 lancé à la demande), `edition-site` (l'Éditeur, d'un brouillon à la page en
-ligne).
+ligne), `graphiques-choisir`, `graphiques-composer` et `graphiques-livrer` (le
+graphiste de données : choisir ou inventer la forme, la composer, la vérifier
+avant de la livrer).
 
 ## L'audit de QA et ses experts
 
