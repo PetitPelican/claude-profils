@@ -58,7 +58,7 @@ l'étage 2** : tous les agents se croiraient CTO.
 | lit | son projet | tout l'atelier, selon ses droits |
 | écrit | son lot, sa copie du code | son dossier ; dans un projet servi, **son carnet seulement** |
 | se monte par | `harnais adopte --equipe` | `harnais adopte` dans son dossier, puis sa fiche importée |
-| fiches | `ops` `po` `qa` `dev` `bi` `graphiste-donnees` | `cto` `harness` `designer` `juriste` `comptable` `hacker` |
+| fiches | `ops` `po` `qa` `dev` `bi` `graphiste-donnees` | `cto` `harness` `designer` `juriste` `comptable` `marketing` `hacker` |
 
 **Attention au mot « expert », il sert deux fois.** La famille ci-dessus est
 une question de **place** (qui sert qui). La variable `HARNAIS_PROFIL=expert`
@@ -214,7 +214,7 @@ vérificateur, sinon l'agent tourne sans harnais sans le dire.
 2. Pour chaque projet qu'il sert : une section de quelques lignes dans son
    `CLAUDE.md` (ce qu'il y sert, où est la charte, où est son carnet), et la
    ligne qui lui ouvre son carnet dans ses droits (§ 5.3).
-3. Même geste pour `juriste`, `comptable`, `hacker`.
+3. Même geste pour `juriste`, `comptable`, `marketing`, `hacker`.
 
 ### Étape 6 — une équipe DEV (exemple : QA, OPS, PO)
 

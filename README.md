@@ -31,6 +31,7 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 | [`editeur`](editeur.md) | Expert | le gardien d'un site : relecture et mise en ligne | Opus |
 | [`juriste`](juriste.md) | Expert | droit français et européen d'une société | Opus |
 | [`comptable`](comptable.md) | Expert | comptabilité et fiscalité d'une société | Opus |
+| [`marketing`](marketing.md) | Expert | communication et marketing : faire connaître un produit, le faire partager | Opus |
 | [`hacker`](hacker.md) | Expert | sécurité offensive, en lecture | Opus |
 
 ## Comment une fiche est faite
@@ -103,7 +104,7 @@ intégrale de chaque fiche, au plus 10 par profil.
 | `wshobson/agents` | 41 k | MIT | ops, hacker, qa (experts de l'audit) |
 | `anthropics/knowledge-work-plugins` | 30 k | Apache-2.0 | po, dev, qa (experts de l'audit) |
 | `trailofbits/skills` | 7,5 k | CC-BY-SA-4.0 | hacker, qa (experts de l'audit) |
-| `coreyhaines31/marketingskills` | 55 k | MIT | designer, editeur, qa (fiche de store) |
+| `coreyhaines31/marketingskills` | 55 k (63,5 k le 30/11) | MIT | designer, editeur, qa (fiche de store), marketing |
 | `docwriter-org/plain-writing-skill` | — | MIT | editeur |
 | `mattpocock/skills` | — | MIT | editeur (`grill-me`) |
 | `ehmo/platform-design-skills` | 625 (26/10) | MIT | designer (la fiche iPad seule, `ipados`), qa (iOS et Android) |
