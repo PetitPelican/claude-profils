@@ -31,7 +31,7 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 | [`editeur`](editeur.md) | Expert | le gardien d'un site : relecture et mise en ligne | Opus |
 | [`juriste`](juriste.md) | Expert | droit français et européen d'une société | Opus |
 | [`comptable`](comptable.md) | Expert | comptabilité et fiscalité d'une société | Opus |
-| [`marketing`](marketing.md) | Expert | communication et marketing : faire connaître un produit, le faire partager | Opus |
+| [`marketing`](marketing.md) | Expert | communication et marketing : stratégie de com, messages, crise ; faire connaître un produit | Opus |
 | [`hacker`](hacker.md) | Expert | sécurité offensive, en lecture | Opus |
 
 ## Comment une fiche est faite
@@ -72,7 +72,8 @@ dans `competences/<nom>/SKILL.md`, et la fiche le cite sous
 lancé à la demande), `edition-site` (l'Éditeur, d'un brouillon à la page en
 ligne), `graphiques-choisir`, `graphiques-composer` et `graphiques-livrer` (le
 graphiste de données : choisir ou inventer la forme, la composer, la vérifier
-avant de la livrer).
+avant de la livrer), `communication-strategie` (l'expert communication et marketing :
+plateforme de marque, récit, messages, plan de com, crise).
 
 ## L'audit de QA et ses experts
 
@@ -109,6 +110,7 @@ intégrale de chaque fiche, au plus 10 par profil.
 | `mattpocock/skills` | — | MIT | editeur (`grill-me`) |
 | `ehmo/platform-design-skills` | 625 (26/10) | MIT | designer (la fiche iPad seule, `ipados`), qa (iOS et Android) |
 | `romainsimon/paperasse` | — | — | comptable |
+| `aaron-he-zhu/aaron-marketing-skills` | 3,2 k (30/11) | Apache-2.0 | marketing (adapté dans `communication-strategie`, pas branché) |
 | `Tough-Respawn/legal-skills-france` | — | MIT | juriste, qa (données personnelles) |
 
 **Écartés après lecture** (ne pas rebrancher sans relire) : `ci-cd-and-automation`
