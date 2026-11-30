@@ -30,7 +30,6 @@ tourne.
 └── <Projet>/                  DEV — une équipe, un dossier par agent
     ├── CLAUDE.md              étage 3 : le projet
     ├── brain/fact/ docs/      la mémoire de l'équipe (son propre dépôt git)
-    │   └── docs/experts/      les carnets des experts consultés
     └── agents/
         ├── QA/   CLAUDE.md (étage 4) · .claude/settings.json · state · todo · code/
         ├── OPS/  …
@@ -56,7 +55,7 @@ l'étage 2** : tous les agents se croiraient CTO.
 | dossier | `<racine>/<Projet>/agents/<NOM>/` | `<racine>/<Expert>/` |
 | possède | un lot d'un projet : son code, sa todo | un métier, ou un commun de l'atelier |
 | lit | son projet | tout l'atelier, selon ses droits |
-| écrit | son lot, sa copie du code | son dossier ; dans un projet servi, **son carnet seulement** |
+| écrit | son lot, sa copie du code | **son dossier seulement** : une fiche et un carnet par projet servi (§ 4.3) |
 | se monte par | `harnais adopte --equipe` | `harnais adopte` dans son dossier, puis sa fiche importée |
 | fiches | `ops` `po` `qa` `dev` `bi` `graphiste-donnees` | `cto` `harness` `designer` `juriste` `comptable` `marketing` `hacker` |
 
@@ -211,9 +210,10 @@ vérificateur, sinon l'agent tourne sans harnais sans le dire.
 
 1. `mkdir ~/Agentic/Designer`, suite du § 3 bis, fiche `designer`
    (`HARNAIS_PROFIL=expert`, posé par la fiche).
-2. Pour chaque projet qu'il sert : une section de quelques lignes dans son
-   `CLAUDE.md` (ce qu'il y sert, où est la charte, où est son carnet), et la
-   ligne qui lui ouvre son carnet dans ses droits (§ 5.3).
+2. Son `CLAUDE.md` importe aussi `expert-plusieurs-projets.md` : un projet
+   par conversation, une fiche et un carnet par projet, dans son dossier
+   (§ 4.3). Pour chaque projet qu'il sert : sa fiche, écrite par lui sur
+   ordre, et le projet entier fermé dans ses droits (§ 5.3).
 3. Même geste pour `juriste`, `comptable`, `marketing`, `hacker`.
 
 ### Étape 6 — une équipe DEV (exemple : QA, OPS, PO)
@@ -243,8 +243,8 @@ Puis :
 1. remplir la mémoire : `/project-init` dans le dossier du projet ;
 2. relire chaque `agents/<NOM>/CLAUDE.md` : **le nom d'un rôle façonne
    l'agent**, ça ne se génère pas ;
-3. ouvrir les carnets des experts qui serviront le projet :
-   `docs/experts/LISEZMOI.md` et un fichier par expert (§ 4) ;
+3. faire écrire, chez chaque expert qui servira le projet, la fiche de ce
+   projet (§ 4.3) ;
 4. **compléter les droits de chaque agent** au périmètre type (§ 5.4) : sans
    ça, ils demandent confirmation et ne lisent rien hors du projet ;
 5. **ajouter le projet aux droits des experts** : les interdictions d'Harness
@@ -306,31 +306,44 @@ attend en retour, et où il est déposé.
   change ni le rôle ni les droits de celui qui le reçoit.
 - L'expert **ne corrige pas** le code du lot : il prescrit, le DEV fait.
 
-### 4.3 Où la réponse vit : le carnet de l'expert
+### 4.3 Un projet par conversation : la fiche et le carnet, chez l'expert
 
-Dans chaque projet servi, l'expert a **un** fichier :
-`<Projet>/docs/experts/<expert>.md`. C'est le seul endroit du projet où il
-écrit — ses droits ferment tout le reste. Les rendus longs vont dans
-`docs/experts/rendus/`.
+Un expert à session sert plusieurs projets **sans les mélanger** : chaque
+conversation porte sur un seul projet, et tout ce qu'il sait d'un projet vit
+dans **son** dossier, jamais dans celui du projet :
 
 ```
-## AAAA-MM-JJ · demandé par <agent>
-**La question, telle qu'elle a été posée.**
-Ce qu'il a répondu, en substance — la décision, pas la transcription.
-Ce qu'il a REFUSÉ, et pourquoi : souvent la moitié de sa valeur.
-→ suite : ce que ça déclenche chez le demandeur, ou « rien pour l'instant ».
+<Expert>/
+├── fiches/<projet>.md     ce qu'est ce projet pour lui (écrite par lui, sur ordre)
+├── carnets/<projet>.md    ses positions passées dans ce projet, datées
+├── carnets/.conversations.json   tenu par le paquet : projet → sa conversation
+└── rendus/<projet>/       les rendus longs
 ```
+
+Le détail, que l'expert importe : `expert-plusieurs-projets.md`. **Chaque
+projet garde sa conversation** : changer de projet, c'est reprendre celle de
+l'autre là où elle s'était arrêtée, jamais effacer. Le paquet donne à l'expert
+la fiche et le carnet du projet au premier message, et lui signale un message
+qui parle d'un autre projet. L'agent qui commande passe par la bascule de
+l'outil des sessions, qui attend le repos, ne coupe pas une conversation où
+l'humain a parlé depuis moins de trente minutes, et n'ouvre rien si l'expert
+est déjà sur le bon projet.
+
+Pourquoi chez l'expert et pas dans le projet : il n'écrit alors dans aucun
+projet, ses droits ferment chaque projet en entier (§ 5.3), et un carnet ne
+voit jamais celui d'un autre projet. L'équipe le lit là où il est.
 
 Une entrée ne se réécrit jamais ; une contradiction plus tard est une
 information. Le carnet sert trois fois : toute l'équipe le lit, l'humain y voit
 ce qu'on a demandé sans passer par personne, et rien ne se perd quand une
 session meurt.
 
-**Un expert sans session** (sorte 3) fonctionne sur le même carnet : le DEV
-lit le fil en entier, charge `docs/experts/roles/<expert>.md` comme consigne
-d'un sous-agent (Sonnet par défaut ; un modèle plus capable se demande à
-l'humain), lui donne le chemin du fil, puis **écrit lui-même l'entrée** :
-personne d'autre ne le fera.
+**Un expert sans session** (sorte 3) tient son fil dans le projet,
+`docs/experts/<expert>.md`, au même format : le DEV lit le fil en entier,
+charge `docs/experts/roles/<expert>.md` comme consigne d'un sous-agent
+(Sonnet par défaut ; un modèle plus capable se demande à l'humain), lui donne
+le chemin du fil, puis **écrit lui-même l'entrée** : personne d'autre ne le
+fera.
 
 ---
 
@@ -425,33 +438,24 @@ seulement lui.**
 
 ### 5.3 Designer, et tout expert de métier
 
-Lit tout, n'écrit que chez lui et dans **son carnet** de chaque projet servi.
-Comme un `deny` n'a pas d'exception, on ferme le projet **entrée par entrée**
-en laissant ouverts `docs/experts/` puis, dedans, tout sauf son carnet :
+Lit tout, n'écrit que chez lui : sa fiche et son carnet de chaque projet sont
+dans son dossier (§ 4.3). Chaque projet se ferme donc **en entier**, sans trou
+à creuser :
 
 ```json
 {
   "env": { "HARNAIS_PROFIL": "expert" },
   "permissions": {
     "deny": [
-      "Edit(~/Agentic/<Projet>/.claude/**)",
-      "Edit(~/Agentic/<Projet>/.git/**)",
-      "Edit(~/Agentic/<Projet>/CLAUDE.md)",
-      "Edit(~/Agentic/<Projet>/agents/**)",
-      "Edit(~/Agentic/<Projet>/fact/**)",
-      "Edit(~/Agentic/<Projet>/shared/**)",
-      "Edit(~/Agentic/<Projet>/assets/**)",
-      "Edit(~/Agentic/<Projet>/docs/decisions.md)",
-      "Edit(~/Agentic/<Projet>/docs/experts/LISEZMOI.md)",
-      "Edit(~/Agentic/<Projet>/docs/experts/roles/**)"
+      "Edit(~/Agentic/<Projet>/**)",
+      "Edit(~/Agentic/<Autre projet>/**)"
     ]
   }
 }
 ```
 
-Générer la liste à partir du contenu réel du projet (`ls -A` de la racine et
-de `docs/`), la dater, et la refaire quand le projet grossit. Le carnet
-(`docs/experts/designer.md`) et `docs/experts/rendus/` restent ouverts.
+La liste reste une énumération datée (§ 5, règle 6) : un projet neuf s'y
+ajoute le jour où l'expert le sert.
 
 ### 5.4 Une équipe DEV — le périmètre type
 

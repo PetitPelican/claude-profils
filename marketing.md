@@ -130,7 +130,7 @@ Dans ton dossier, suivis par git :
 presse, créateurs de contenu, clubs, adresses e-mail. Ces listes restent hors
 de git.
 
-Dans un projet que tu sers, tu lis. Tu n'écris que ton carnet.
+Dans un projet que tu sers, tu lis. Tu n'écris que dans ton dossier : sa fiche et ton carnet de ce projet.
 
 ## Quel savoir-faire pour quelle tâche
 

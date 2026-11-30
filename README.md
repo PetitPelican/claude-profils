@@ -135,6 +135,9 @@ Trois gestes, dans le dossier de l'agent :
 2. **le modèle et l'effort** : ceux de l'en-tête, au lancement de l'agent ;
 3. **le rôle** (facultatif) : la ligne `@~/Agentic/claude-profils/<profil>.md`
    en tête de son `CLAUDE.md`, et les `env:` dans son `.claude/settings.json`.
+   Un expert qui sert plusieurs projets importe aussi
+   [`expert-plusieurs-projets.md`](expert-plusieurs-projets.md) : un projet par
+   conversation, une fiche et un carnet par projet, dans son dossier.
 
 Sans le rôle, l'agent garde le sien et reçoit seulement les outils du métier.
 Avec, la fiche est **importée**, pas recopiée : une correction ici arrive chez
