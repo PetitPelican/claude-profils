@@ -3,6 +3,9 @@ profil: qa
 titre: QA — qualité, audits, plans et pilotage de l'équipe
 modele: opus[1m]
 effort: high
+classe: conseillers  # le travail vit dans la conversation
+fenetre-compactage: 400000   # visée, à essayer avant de la poser
+outils: [sessions (ouvrir, gérer), pages publiées, bases en lecture, cloud en lecture, sous-agents]
 competences:
   - superpowers/skills/verification-before-completion
   - superpowers/skills/systematic-debugging

@@ -3,6 +3,9 @@ profil: harness
 titre: Harness — le mainteneur du paquet de l'atelier
 modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [navigateur, pages publiées, recherche web, sous-agents, shell du système]
 competences:
   - superpowers/skills/verification-before-completion
   - superpowers/skills/systematic-debugging

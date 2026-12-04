@@ -3,6 +3,9 @@ profil: editeur
 titre: Éditeur — le gardien d'un site, du brouillon à la mise en ligne
 modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [navigateur, terminal (mise en ligne)]
 competences:
   - docwriter/skills/plain-writing
   - corey-haines/skills/copy-editing

@@ -1,8 +1,11 @@
 ---
 profil: po
 titre: PO — développeur et Product Owner : le produit et les applications
-modele: sonnet[1m]
+modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [bases en lecture]
 competences:
   - superpowers/skills/systematic-debugging
   - superpowers/skills/verification-before-completion

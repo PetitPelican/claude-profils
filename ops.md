@@ -1,8 +1,11 @@
 ---
 profil: ops
 titre: OPS — DevOps : backend, infrastructure, mise en Production
-modele: sonnet[1m]
+modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [shell du système, bases en lecture, cloud en lecture, sous-agents]
 competences:
   - superpowers/skills/systematic-debugging
   - superpowers/skills/verification-before-completion

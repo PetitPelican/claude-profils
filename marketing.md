@@ -3,6 +3,9 @@ profil: marketing
 titre: Communication et marketing — ce que la société dit d'elle, et faire connaître son produit
 modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [navigateur, recherche web, pages publiées]
 competences:
   - corey-haines/skills/product-marketing
   - corey-haines/skills/marketing-plan

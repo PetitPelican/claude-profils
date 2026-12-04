@@ -17,22 +17,46 @@ et les commandes : [`METHODE.md`](METHODE.md).
 **DEV** : un agent de projet, qui possède un lot. **Expert** : un agent
 transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 
-| Profil | Famille | Métier | Modèle |
+| Profil | Famille | Métier | Modèle par défaut |
 |---|---|---|---|
-| [`ops`](ops.md) | DEV | DevOps : backend, infrastructure, mise en Production | Sonnet |
-| [`po`](po.md) | DEV | développeur et Product Owner : le produit et les applications | Sonnet |
+| [`ops`](ops.md) | DEV | DevOps : backend, infrastructure, mise en Production | Opus |
+| [`po`](po.md) | DEV | développeur et Product Owner : le produit et les applications | Opus |
 | [`qa`](qa.md) | DEV | qualité, audits, plans et pilotage de l'équipe | Opus |
 | [`dev`](dev.md) | DEV | un produit construit seul, de la base aux écrans (PO + OPS) | Opus |
 | [`bi`](bi.md) | DEV | tableaux de bord, chemin des données | Opus |
-| [`graphiste-donnees`](graphiste-donnees.md) | DEV | graphiques et infographies : comprendre la donnée, la mettre en forme | Opus |
 | [`cto`](cto.md) | Expert | la machine, les agents et les communs | Opus |
 | [`harness`](harness.md) | Expert | le paquet du harnais | Opus |
-| [`designer`](designer.md) | Expert | identité, interfaces, supports, données | Opus |
+| [`designer`](designer.md) | Expert | identité, interfaces, supports, graphiques et infographies | Opus |
 | [`editeur`](editeur.md) | Expert | le gardien d'un site : relecture et mise en ligne | Opus |
 | [`juriste`](juriste.md) | Expert | droit français et européen d'une société | Opus |
 | [`comptable`](comptable.md) | Expert | comptabilité et fiscalité d'une société | Opus |
 | [`marketing`](marketing.md) | Expert | communication et marketing : stratégie de com, messages, crise ; faire connaître un produit | Opus |
 | [`hacker`](hacker.md) | Expert | sécurité offensive, en lecture | Opus |
+
+**Deux classes**, selon où vit le travail. **Exécutants** (`ops`, `po`, `dev`,
+`bi`, `designer`, `editeur`, `marketing`, `harness`) : le travail vit dans des
+fichiers, un compactage coûte peu ; fenêtre visée 250 000 jetons.
+**Conseillers** (`qa`, `cto`, `juriste`, `comptable`, `hacker`) : ils auditent,
+planifient et donnent un avis ; le travail vit dans la conversation (constats,
+preuves), un compactage coûte cher ; fenêtre visée 400 000 jetons. Ces
+fenêtres sont des hypothèses à essayer avant d'être posées chez les agents.
+
+**Le modèle suit la classe et l'abonnement** ; la fiche ne porte que sa classe
+et un modèle par défaut (Opus), utilisé quand l'abonnement n'est pas connu.
+
+| Abonnement | Exécutants | Conseillers |
+|---|---|---|
+| Pro | Sonnet | Opus |
+| Max | Opus | Fable |
+
+**Les outils, à trois étages.** La fiche nomme des **types** d'outils (shell du
+système, cloud en lecture, navigateur…), jamais un produit. Le projet nomme
+l'outil précis de sa stack dans `.claude/outils.json` (et peut y garder un type
+en plus, ou en refuser un). Le paquet du harnais en tire les refus :
+`harnais outils` à blanc montre ce qui serait retiré, `--go` l'écrit dans les
+réglages de l'agent ; un outil appelé dans les 30 derniers jours n'est pas
+retiré. Un agent sans profil reçoit la fiche [`socle`](socle.md) :
+`harnais outils --fiche socle.md`.
 
 ## Comment une fiche est faite
 
@@ -49,8 +73,11 @@ Un en-tête, puis le rôle en texte :
 ---
 profil: designer            # le nom qu'on passe à la commande
 titre: Designer             # ce que l'humain lit
-modele: opus[1m]            # posé à chaque relance de l'agent
+modele: opus[1m]            # par défaut ; la table classe × abonnement l'emporte
 effort: high
+classe: executants          # executants ou conseillers
+fenetre-compactage: 250000  # visée, en jetons
+outils: [navigateur, recherche web]   # des types d'outils, jamais un produit
 competences:                # chemins sous ~/.claude-competences/, rafraîchis chaque lundi
   - corey-haines/skills/copywriting
 competences-atelier:        # savoir-faire écrits ici, sous competences/ (facultatif)
@@ -71,8 +98,8 @@ dans `competences/<nom>/SKILL.md`, et la fiche le cite sous
 `revue-projet` et `audit-code` (une revue d'ensemble ou un audit de code
 lancé à la demande), `edition-site` (l'Éditeur, d'un brouillon à la page en
 ligne), `graphiques-choisir`, `graphiques-composer` et `graphiques-livrer` (le
-graphiste de données : choisir ou inventer la forme, la composer, la vérifier
-avant de la livrer), `communication-strategie` (l'expert communication et marketing :
+Designer, sur une donnée : choisir ou inventer la forme, la composer, la
+vérifier avant de la livrer), `communication-strategie` (l'expert communication et marketing :
 plateforme de marque, récit, messages, plan de com, crise).
 
 ## L'audit de QA et ses experts

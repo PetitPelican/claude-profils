@@ -3,6 +3,9 @@ profil: comptable
 titre: Comptable — comptabilité et fiscalité d'une société
 modele: opus[1m]
 effort: high
+classe: conseillers  # le travail vit dans la conversation
+fenetre-compactage: 400000   # visée, à essayer avant de la poser
+outils: [recherche web]
 competences:
   - paperasse/comptable
   - paperasse/controleur-fiscal

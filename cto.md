@@ -3,6 +3,9 @@ profil: cto
 titre: CTO — la machine, les agents et les communs d'un atelier
 modele: opus[1m]
 effort: high
+classe: conseillers  # le travail vit dans la conversation
+fenetre-compactage: 400000   # visée, à essayer avant de la poser
+outils: [sessions (gérer), shell du système, navigateur, recherche web, sous-agents, pages publiées]
 competences:
   - superpowers/skills/verification-before-completion
   - superpowers/skills/systematic-debugging

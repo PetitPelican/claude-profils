@@ -24,8 +24,8 @@ tourne.
 ├── Juriste/ · Comptable/ …    ┘
 │
 ├── claude-harnais/            ┐ LES COMMUNS — trois dépôts
-├── claude-starter/            │ paquet (à Harness), modèle de projet et
-├── claude-profils/            ┘ bibliothèque des métiers (au CTO)
+├── claude-starter/            │ paquet, modèle de projet et bibliothèque
+├── claude-profils/            ┘ des métiers, tous trois à Harness
 │
 └── <Projet>/                  DEV — une équipe, un dossier par agent
     ├── CLAUDE.md              étage 3 : le projet
@@ -57,7 +57,7 @@ l'étage 2** : tous les agents se croiraient CTO.
 | lit | son projet | tout l'atelier, selon ses droits |
 | écrit | son lot, sa copie du code | **son dossier seulement** : une fiche et un carnet par projet servi (§ 4.3) |
 | se monte par | `harnais adopte --equipe` | `harnais adopte` dans son dossier, puis sa fiche importée |
-| fiches | `ops` `po` `qa` `dev` `bi` `graphiste-donnees` | `cto` `harness` `designer` `juriste` `comptable` `marketing` `hacker` |
+| fiches | `ops` `po` `qa` `dev` `bi` | `cto` `harness` `designer` `editeur` `juriste` `comptable` `marketing` `hacker` |
 
 **Attention au mot « expert », il sert deux fois.** La famille ci-dessus est
 une question de **place** (qui sert qui). La variable `HARNAIS_PROFIL=expert`
@@ -201,8 +201,8 @@ vérificateur, sinon l'agent tourne sans harnais sans le dire.
 
 1. `mkdir ~/Agentic/Harness`, puis la suite du § 3 bis, fiche `harness`
    (pas de `HARNAIS_PROFIL`).
-2. Son terrain est le dépôt `claude-harnais/`, **sauf `atelier/`** (les outils
-   du poste, au CTO). Droits : § 5.2.
+2. Son terrain : le dépôt `claude-harnais/` (`atelier/`, les outils du poste,
+   compris), `claude-starter/` et `claude-profils/`. Droits : § 5.2.
 3. À chaque publication du paquet, Harness prévient le CTO, qui vérifie que les
    outils du poste répondent avec la nouvelle version.
 
@@ -374,9 +374,14 @@ Partout : le paquet déclaré et activé —
 "enabledPlugins": { "harnais@atelier": true }
 ```
 
+Jamais de `ask` sur `git push` : le garde des envois du paquet laisse passer
+les branches de travail et demande un clic pour la branche principale (décision
+du 03/12 ; la règle `ask` coûtait 85 clics en 14 jours à l'humain).
+
 ### 5.1 CTO
 
-Tout l'atelier en écriture, **sauf le paquet**, qui est à Harness. La règle
+Tout l'atelier en écriture, **sauf le paquet, ses outils du poste et les
+profils**, qui sont à Harness. La règle
 « on n'écrit dans un projet qu'avec l'autorisation de l'humain, tracée dans
 `docs/decisions.md` » est tenue par la discipline, pas par le réglage : le CTO
 doit pouvoir débloquer n'importe quoi.
@@ -389,21 +394,24 @@ doit pouvoir débloquer n'importe quoi.
     "allow": ["Bash(*)", "Read(*)", "Edit(~/Agentic/**)"],
     "deny": [
       "Edit(~/Agentic/claude-harnais/<dossier du paquet>/**)",
-      "… un par dossier du paquet, sauf atelier/ …",
-      "Edit(~/Agentic/claude-harnais/*.md)"
+      "… un par dossier du paquet, atelier/ compris …",
+      "Edit(~/Agentic/claude-harnais/*.md)",
+      "Edit(~/Agentic/claude-profils/**)"
     ]
   }
 }
 ```
 
 **À lui** : la machine et ses services, les agents (montage, droits, relances,
-ressources), les outils du poste (`claude-harnais/atelier/`), `claude-starter`,
-`claude-profils`, les étages 1 et 2. **Pas à lui** : le paquet, les projets.
+ressources), les étages 1 et 2. **Pas à lui** : le paquet et ses outils du
+poste (`claude-harnais/atelier/`), `claude-starter`, `claude-profils`, les
+projets.
 
 ### 5.2 Harness
 
-Deux arbres ouverts, deux seulement : son dossier et le dépôt du paquet — moins
-`atelier/`. Tout le reste est fermé **nommément**.
+Trois arbres ouverts, trois seulement : son dossier, le dépôt du paquet
+(`atelier/` compris) et le dépôt des profils. Tout le reste est fermé
+**nommément**. Les modèles de démarrage (`claude-starter`) sont aussi à lui.
 
 ```json
 {
@@ -413,6 +421,8 @@ Deux arbres ouverts, deux seulement : son dossier et le dépôt du paquet — mo
       "Bash(*)", "Read(*)",
       "Edit(~/Agentic/Harness/**)",
       "Edit(~/Agentic/claude-harnais/**)",
+      "Edit(~/Agentic/claude-profils/**)",
+      "Edit(~/Agentic/claude-starter/**)",
       "Bash(claude plugin update harnais@atelier*)",
       "Bash(claude plugin marketplace update atelier*)"
     ],
@@ -420,9 +430,6 @@ Deux arbres ouverts, deux seulement : son dossier et le dépôt du paquet — mo
       "Edit(~/Agentic/CTO/**)",
       "Edit(~/Agentic/Designer/**)",
       "Edit(~/Agentic/<Projet>/**)",
-      "Edit(~/Agentic/claude-starter/**)",
-      "Edit(~/Agentic/claude-profils/**)",
-      "Edit(~/Agentic/claude-harnais/atelier/**)",
       "Edit(~/.claude/plugins/cache/**)",
       "Edit(~/.claude/plugins/marketplaces/**)",
       "Edit(~/.local/bin/**)"

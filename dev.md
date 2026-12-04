@@ -3,6 +3,9 @@ profil: dev
 titre: Dev — un produit construit seul, de la base aux écrans
 modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [navigateur, recherche web, sous-agents, envoi de fichiers]
 competences:
   - superpowers/skills/systematic-debugging
   - superpowers/skills/verification-before-completion

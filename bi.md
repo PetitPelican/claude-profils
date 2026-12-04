@@ -3,6 +3,9 @@ profil: bi
 titre: BI — tableaux de bord et chemin des données
 modele: opus[1m]
 effort: high
+classe: executants   # le travail vit dans des fichiers
+fenetre-compactage: 250000   # visée, à essayer avant de la poser
+outils: [bases en lecture]
 competences:
   - anthropic-travail/data/skills/validate-data
   - anthropic-travail/data/skills/data-visualization

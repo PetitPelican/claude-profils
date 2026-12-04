@@ -3,6 +3,9 @@ profil: juriste
 titre: Juriste — droit français et européen d'une société
 modele: opus[1m]
 effort: high
+classe: conseillers  # le travail vit dans la conversation
+fenetre-compactage: 400000   # visée, à essayer avant de la poser
+outils: [navigateur, recherche web]
 competences:
   - legal-france/src/legal-france/skills/legal-france
   - legal-france/src/legal-france/skills/legal-france-administratif

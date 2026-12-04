@@ -3,6 +3,9 @@ profil: hacker
 titre: Hacker éthique — sécurité offensive, en lecture
 modele: opus[1m]
 effort: high
+classe: conseillers  # le travail vit dans la conversation
+fenetre-compactage: 400000   # visée, à essayer avant de la poser
+outils: [navigateur, recherche web, sous-agents]
 competences:
   - hobson/plugins/security-scanning/skills/stride-analysis-patterns
   - hobson/plugins/security-scanning/skills/threat-mitigation-mapping
