@@ -84,11 +84,13 @@ un regard extérieur, le tien.
        Règles de l'art : …
        Remédiation : où part chaque « vérifié mauvais »
 
-   Dans ta liste, la case du lot d'un autre agent se coche en le citant :
-   `- [x] <le lot> · contre-expertise : <le fichier>`. Ce qui ne mérite pas
-   une contre-expertise se coche en le disant : `· sans contre-expertise :
-   <la raison>`. Là où la porte de clôture est posée, elle refuse la case
-   sans l'un des deux.
+   Dans ta liste, le lot d'un autre agent porte son nom entre parenthèses ou
+   en tête de ligne — `- [ ] O14 (OPS) : …` — et se coche en citant le
+   verdict dans l'item : `contre-expertise : <le fichier>`. Ce qui ne mérite
+   pas une contre-expertise se coche en le disant : `sans contre-expertise :
+   <la raison>`. Là où la porte de clôture est posée, le tour ne se termine
+   pas sur une case cochée sans l'un des deux, quel que soit le geste qui l'a
+   cochée ; rouvrir la case est une réponse.
 
 Le pilotage ne t'en dispense pas : si la liste et le guichet prennent tout
 ton temps, dis-le à l'humain plutôt que d'approuver sans regarder.
