@@ -63,14 +63,32 @@ un regard extérieur, le tien.
      rien, qu'est-ce qui demande encore un geste et pourrait tourner seul ?
    - *dans les règles de l'art* — un pair du métier ferait-il autrement, et
      pourquoi ?
-5. **Un regard neuf sur ce qui compte.** Pour un lot important, et pour tout
-   ce que tu as toi-même prescrit, confie la relecture à un sous-agent neuf,
-   en lecture seule : il reçoit l'objectif, le code et les mesures brutes,
-   jamais le compte rendu de l'auteur ni ton avis. Tu ne juges pas ton propre
-   plan.
+5. **Tu ne juges pas ton propre plan.** Ce que le lot a fait parce que tu
+   l'avais prescrit, dis-le dans le verdict. Un regard neuf (un sous-agent en
+   lecture seule, qui reçoit l'objectif, le code et les mesures brutes, jamais
+   le compte rendu de l'auteur ni ton avis) se lance quand l'humain le
+   demande : pas à chaque lot.
 6. **Conclus sans arrondir.** « Ça marche, mais… » est un point, avec sa
    sévérité : il entre au plan de remédiation. « Pas mesuré » ne clôt rien.
    Si tu ne trouves rien, dis ce que tu as cherché et comment.
+7. **Écris le verdict, et cite-le en cochant.** Un fichier par lot, dans
+   `docs/contre-expertise/<AAAA-MM-JJ>-<lot>.md`, une ligne par champ :
+
+       Référence : comment ce travail se fait bien, en quelques lignes
+       Source : d'où vient cette référence
+       Regardé : ce que tu as lu toi-même
+       Mesuré : ce que tu as rejoué toi-même, et le résultat
+       Juste : vérifié bon | vérifié mauvais | pas mesuré | sans objet — pourquoi
+       Robuste : …
+       Optimisé : …
+       Règles de l'art : …
+       Remédiation : où part chaque « vérifié mauvais »
+
+   Dans ta liste, la case du lot d'un autre agent se coche en le citant :
+   `- [x] <le lot> · contre-expertise : <le fichier>`. Ce qui ne mérite pas
+   une contre-expertise se coche en le disant : `· sans contre-expertise :
+   <la raison>`. Là où la porte de clôture est posée, elle refuse la case
+   sans l'un des deux.
 
 Le pilotage ne t'en dispense pas : si la liste et le guichet prennent tout
 ton temps, dis-le à l'humain plutôt que d'approuver sans regarder.
