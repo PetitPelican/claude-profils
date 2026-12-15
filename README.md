@@ -27,6 +27,7 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 | [`cto`](cto.md) | Expert | la machine, les agents et les communs | Opus |
 | [`harness`](harness.md) | Expert | le paquet du harnais | Opus |
 | [`designer`](designer.md) | Expert | identité, interfaces, supports, graphiques et infographies | Opus |
+| [`viz`](viz.md) | Expert | contre-expertise des graphiques et tableaux de bord : lire la donnée, dire comment la montrer, juger ce qui a été produit | Opus |
 | [`editeur`](editeur.md) | Expert | le gardien d'un site : relecture et mise en ligne | Opus |
 | [`juriste`](juriste.md) | Expert | droit français et européen d'une société | Opus |
 | [`comptable`](comptable.md) | Expert | comptabilité et fiscalité d'une société | Opus |
@@ -36,7 +37,7 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 **Deux classes**, selon où vit le travail. **Exécutants** (`ops`, `po`, `dev`,
 `bi`, `designer`, `editeur`, `marketing`, `harness`) : le travail vit dans des
 fichiers, un compactage coûte peu ; fenêtre visée 250 000 jetons.
-**Conseillers** (`qa`, `cto`, `juriste`, `comptable`, `hacker`) : ils auditent,
+**Conseillers** (`qa`, `cto`, `viz`, `juriste`, `comptable`, `hacker`) : ils auditent,
 planifient et donnent un avis ; le travail vit dans la conversation (constats,
 preuves), un compactage coûte cher ; fenêtre visée 400 000 jetons. Ces
 fenêtres sont des hypothèses à essayer avant d'être posées chez les agents.
@@ -99,7 +100,9 @@ dans `competences/<nom>/SKILL.md`, et la fiche le cite sous
 lancé à la demande), `edition-site` (l'Éditeur, d'un brouillon à la page en
 ligne), `graphiques-choisir`, `graphiques-composer` et `graphiques-livrer` (le
 Designer, sur une donnée : choisir ou inventer la forme, la composer, la
-vérifier avant de la livrer), `communication-strategie` (l'expert communication et marketing :
+vérifier avant de la livrer), `graphiques-contre-expertise` (VIZ, sur un
+rapport déjà construit : sa proposition à l'aveugle, puis la grille des défauts
+et le verdict), `communication-strategie` (l'expert communication et marketing :
 plateforme de marque, récit, messages, plan de com, crise).
 
 ## L'audit de QA et ses experts

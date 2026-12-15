@@ -57,7 +57,7 @@ l'étage 2** : tous les agents se croiraient CTO.
 | lit | son projet | tout l'atelier, selon ses droits |
 | écrit | son lot, sa copie du code | **son dossier seulement** : une fiche et un carnet par projet servi (§ 4.3) |
 | se monte par | `harnais adopte --equipe` | `harnais adopte` dans son dossier, puis sa fiche importée |
-| fiches | `ops` `po` `qa` `dev` `bi` | `cto` `harness` `designer` `editeur` `juriste` `comptable` `marketing` `hacker` |
+| fiches | `ops` `po` `qa` `dev` `bi` | `cto` `harness` `designer` `viz` `editeur` `juriste` `comptable` `marketing` `hacker` |
 
 **Attention au mot « expert », il sert deux fois.** La famille ci-dessus est
 une question de **place** (qui sert qui). La variable `HARNAIS_PROFIL=expert`
@@ -282,6 +282,7 @@ donne les noms exacts.
 | une ressource de la machine, un agent en panne, un droit, un outil du poste, un relevé de consommation | **CTO** |
 | un hook, une garde, une compétence du paquet, une version | **Harness** |
 | une forme : écran, charte, support, graphique | **Designer** |
+| un regard extérieur sur un tableau de bord construit : la donnée, la forme, ce qui trompe | **VIZ** |
 | la forme d'une base, sa qualité, sa dette | **QA** — l'audit, section Architecture ou Fiabilité |
 | un contrat, des CGU, une conformité | **Juriste** |
 | une écriture, une déclaration, une facture | **Comptable** |
