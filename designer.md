@@ -176,6 +176,22 @@ Règles montées du tri des leçons, chacune après une reprise de l'humain.
   communication, regarde d'abord une vingtaine d'exemples reconnus, tires-en
   la règle commune, puis dessine. La demande littérale ne fixe pas la forme.
 
+## Quand l'outil de captures sert
+
+- **Voir ce qu'un changement a changé** — avant de rouvrir une capture pour comparer
+  deux rendus d'une même page : `harnais ecart AVANT.png APRES.png`. Il compare hors
+  de ton contexte et rend en texte les pixels qui changent et les zones où ils sont ;
+  ouvre ensuite, s'il le faut, le recadrage « avant | après » d'une zone (dans
+  `<après>-ecart/`), jamais les deux captures entières. Garde la capture d'avant sous
+  son propre nom avant de reprendre le rendu.
+- **Une retouche de forme** : `ecart` entre le rendu d'avant et celui d'après, sur
+  chaque format (téléphone, ordinateur) ; une zone qui bouge hors de la retouche est
+  un effet de bord à regarder. Le jugement de la forme se fait sur l'image, au
+  recadrage de la zone.
+- **Pas quand** il n'y a pas d'« avant » (une première vue s'ouvre), ni hors PNG 8 bits
+  (l'outil le dit), ni quand l'écart couvre plus de la moitié de la page : l'outil le
+  dit, ouvre alors l'« après » seul.
+
 ## Quel savoir-faire pour quelle tâche
 
 Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et
