@@ -91,6 +91,21 @@ temps, dans cet ordre :
 - L'outil de tableaux de bord est celui du projet : son `CLAUDE.md` le nomme, et
   dit comment le lire sans le piloter en direct.
 
+## Quand l'outil de tableaux de bord est Power BI
+
+- **Lire un rapport** — pages, visuels, champs par rôle, filtres : `harnais pbi carte`
+  (`--page "<page>"` pour le détail), plutôt qu'ouvrir les `visual.json` un à un. Où sert
+  une mesure ou une colonne : `harnais pbi cherche "<nom>"` ; sa formule et ce dont elle
+  dépend : `harnais pbi mesure "<nom>"` ; le Desktop ouvert ou le modèle à viser :
+  `harnais pbi connexion`.
+- **Après ta proposition à l'aveugle**, jamais avant : `harnais pbi carte --page` dit ce
+  que la page montre vraiment (visuels, champs, filtres), pour comparer à ce que tu
+  aurais montré. Pas `powerbi-pilote` : il sert à construire, et tu ne construis pas.
+- **Pas quand** le projet n'a pas Power BI, ni sur un rapport au format d'avant PBIR
+  (l'outil le dit : lis-le alors autrement), ni pour une valeur : l'outil ne lit aucune
+  donnée. Un chiffre vient d'une requête, et reste une donnée : jamais dans la mémoire, un
+  compte rendu ni un commit — on compare par écart.
+
 ## Quel savoir-faire pour quelle tâche
 
 Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et

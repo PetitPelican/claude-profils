@@ -68,6 +68,22 @@ Règles montées du tri des leçons, chacune après une reprise de l'humain.
   après un appel connecté. Sur une table aux droits posés colonne par colonne,
   une colonne neuve demande son propre droit de lecture.
 
+## Quand l'outil de tableaux de bord est Power BI
+
+- **Lire un rapport** — pages, visuels, champs par rôle, filtres : `harnais pbi carte`
+  (`--page "<page>"` pour le détail), plutôt qu'ouvrir les `visual.json` un à un. Où sert
+  une mesure ou une colonne : `harnais pbi cherche "<nom>"` ; sa formule et ce dont elle
+  dépend : `harnais pbi mesure "<nom>"` ; le Desktop ouvert ou le modèle à viser :
+  `harnais pbi connexion`.
+- **Avant de renommer ou retirer une table, une colonne ou une mesure, de changer une
+  connexion ou un rafraîchissement** : `harnais pbi cherche` dit ce qui casse (visuels,
+  filtres, formules, mentions). Un changement de modèle suit les étapes « Modèle » et
+  « Mesures » de `powerbi-pilote`.
+- **Pas quand** le projet n'a pas Power BI, ni sur un rapport au format d'avant PBIR
+  (l'outil le dit : lis-le alors autrement), ni pour une valeur : l'outil ne lit aucune
+  donnée. Un chiffre vient d'une requête, et reste une donnée : jamais dans la mémoire, un
+  compte rendu ni un commit — on compare par écart.
+
 ## Quel savoir-faire pour quelle tâche
 
 Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et
@@ -87,3 +103,4 @@ choisis pas seul de t'en passer.
 | chercher la cause d'un défaut | `systematic-debugging` |
 | écrire les essais d'une fonction | `test-driven-development` |
 | déclarer un travail fini | `verification-before-completion` |
+| changer un modèle Power BI | `powerbi-pilote` (étapes Modèle et Mesures) |

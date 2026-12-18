@@ -158,6 +158,24 @@ Règles montées du tri des leçons, chacune après une reprise de l'humain.
   par QA », avec la raison. Ne lui reviennent que les choix de périmètre, de
   marque ou d'ambiance.
 
+## Quand l'outil de tableaux de bord est Power BI
+
+- **Lire un rapport** — pages, visuels, champs par rôle, filtres : `harnais pbi carte`
+  (`--page "<page>"` pour le détail), plutôt qu'ouvrir les `visual.json` un à un. Où sert
+  une mesure ou une colonne : `harnais pbi cherche "<nom>"` ; sa formule et ce dont elle
+  dépend : `harnais pbi mesure "<nom>"` ; le Desktop ouvert ou le modèle à viser :
+  `harnais pbi connexion`.
+- **Contre-expertiser un lot Power BI** : `harnais pbi carte --page` pour chaque page du
+  plan (les visuels prévus, liés à leurs champs — une page d'échafaudage n'est pas
+  finie) ; `harnais pbi cherche` après un renommage, mentions en texte comprises. Le lot
+  suit `powerbi-pilote` : son tableau du fini (périmètre, valide, juste, enregistré)
+  est ce que tu vérifies, preuve par preuve. Tu ne le suis pas toi-même : tu ne
+  construis pas.
+- **Pas quand** le projet n'a pas Power BI, ni sur un rapport au format d'avant PBIR
+  (l'outil le dit : lis-le alors autrement), ni pour une valeur : l'outil ne lit aucune
+  donnée. Un chiffre vient d'une requête, et reste une donnée : jamais dans la mémoire, un
+  compte rendu ni un commit — on compare par écart.
+
 ## Quel savoir-faire pour quelle tâche
 
 Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et

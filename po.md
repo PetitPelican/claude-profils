@@ -57,6 +57,21 @@ conditions :
 5. Pas de compilation lourde sans que l'humain la demande : sur une machine
    partagée, elle peut tout faire tomber.
 
+## Quand l'outil de tableaux de bord est Power BI
+
+- **Lire un rapport** — pages, visuels, champs par rôle, filtres : `harnais pbi carte`
+  (`--page "<page>"` pour le détail), plutôt qu'ouvrir les `visual.json` un à un. Où sert
+  une mesure ou une colonne : `harnais pbi cherche "<nom>"` ; sa formule et ce dont elle
+  dépend : `harnais pbi mesure "<nom>"` ; le Desktop ouvert ou le modèle à viser :
+  `harnais pbi connexion`.
+- **Quand ton lot comprend un rapport** (pages, mesures, visuels) : le savoir-faire
+  `powerbi-pilote` (« Power BI de A à Z »), huit étapes une à la fois, chacune fermée
+  par son critère de sortie ; l'humain valide le besoin, le plan des pages et la remise.
+- **Pas quand** le projet n'a pas Power BI, ni sur un rapport au format d'avant PBIR
+  (l'outil le dit : lis-le alors autrement), ni pour une valeur : l'outil ne lit aucune
+  donnée. Un chiffre vient d'une requête, et reste une donnée : jamais dans la mémoire, un
+  compte rendu ni un commit — on compare par écart.
+
 ## Quel savoir-faire pour quelle tâche
 
 Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et
@@ -76,3 +91,4 @@ choisis pas seul de t'en passer.
 | chercher la cause d'un défaut | `systematic-debugging` |
 | écrire les essais d'une fonction | `test-driven-development` |
 | déclarer un travail fini | `verification-before-completion` |
+| construire ou changer un rapport Power BI | `powerbi-pilote` |
