@@ -15,8 +15,12 @@ titre: Complément — écrire, pas parler (équipes QA / PO / OPS)
   que pour une action à faire ou une question qui bloque, et il dit ce qu'il attend. Une
   information, un compte rendu, un fait accompli vont dans le carnet (`↗ agent : quoi`
   sous la tâche cochée), ta todo ou un fichier partagé : personne n'est réveillé.
+- **Sans réponse attendue, « pour info ».** Par HUD, un message qui n'attend rien (accusé,
+  information, compte rendu sans question) part avec `information: true` : il attend le
+  tour suivant du destinataire sans en ouvrir un. C'est ainsi qu'une mère accuse le
+  rapport de sa fille.
 - **Pas de boucle.** Jamais de réponse à un accusé ni de remerciement : deux tours pour
-  rien, la garde les refuse. Un message par tâche, tous ses points dedans. Un sujet = un
+  rien, la garde les refuse (sauf « pour info »). Un message par tâche, tous ses points dedans. Un sujet = un
   aller-retour : au-delà, QA tranche ou pose la question à l'humain.
 - **PO, OPS — tâche finie : « fait, à vérifier » dans ta todo**, avec sa preuve. Pas de
   message de fin de tâche : QA la lit.
@@ -26,5 +30,8 @@ titre: Complément — écrire, pas parler (équipes QA / PO / OPS)
   l'humain, aux boutons, au moment du geste. Les autres questions vont à QA.
 - **L'humain parle en direct à PO ou à OPS** : l'agent note l'essentiel au carnet pour QA
   (`↗ QA : …`).
-- **Tâche finie, conversation close** : la todo, l'état et le carnet disent tout ce qui
-  compte ; la conversation suivante repart de là, la mémoire relue au briefing.
+- **Tâche finie, conversation close** (PO, OPS) : la todo, l'état et le carnet disent tout
+  ce qui compte ; la conversation suivante repart de là, la mémoire relue au briefing.
+- **QA — chantier fini, conversation close** (décision de l'humain, 22/12/2026) : QA
+  repart lui aussi d'une conversation neuve à la fin de chaque chantier ; sa mémoire reste
+  dans ses fichiers (todo, état, carnet, décisions).
