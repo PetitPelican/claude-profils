@@ -34,6 +34,14 @@ transverse, qui sert l'atelier ou plusieurs projets (`METHODE.md`, § 2).
 | [`marketing`](marketing.md) | Expert | communication et marketing : stratégie de com, messages, crise ; faire connaître un produit | Opus |
 | [`hacker`](hacker.md) | Expert | sécurité offensive, en lecture | Opus |
 
+**Des compléments, cités en plus de la fiche** selon ce que fait le projet ; ils
+ne portent que des savoir-faire, aucune règle (tri par profil du 22/12/2026) :
+[`application`](application.md) (écrans web, mobile, étude d'usagers, veille,
+paiement : une équipe qui construit une application), [`donnees`](donnees.md)
+(requêtes et contrôle d'un chiffre : OPS et QA d'une équipe de flux de données et
+de rapports ; son PO cite `bi`). L'agent les cite sur sa ligne de métier :
+« Ton métier : `~/…/claude-profils/ops.md` et `donnees.md` ».
+
 **Deux classes**, selon où vit le travail. **Exécutants** (`ops`, `po`, `dev`,
 `bi`, `designer`, `editeur`, `marketing`, `harness`) : le travail vit dans des
 fichiers, un compactage coûte peu ; fenêtre visée 250 000 jetons.

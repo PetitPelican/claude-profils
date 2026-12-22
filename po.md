@@ -9,15 +9,11 @@ outils: [bases en lecture, sous-agents]
 competences:
   - superpowers/skills/systematic-debugging
   - superpowers/skills/verification-before-completion
-  - osmani/skills/frontend-ui-engineering
   - osmani/skills/test-driven-development
   - anthropic-travail/product-management/skills/write-spec
-  - anthropic-travail/product-management/skills/synthesize-research
-  - anthropic-travail/product-management/skills/competitive-brief
-  - ehmo-plateformes/skills/ios
-  - ehmo-plateformes/skills/android
-  - hobson/plugins/ui-design/skills/accessibility-compliance
-  - osmani/skills/performance-optimization
+# Ce qui ne sert qu'à une application (écrans web, mobile, étude d'usagers,
+# veille) est dans `application.md` ; les rapports et la donnée, dans `bi.md`.
+# Le CLAUDE.md de l'agent cite celle qui va avec son projet (22/12/2026).
 env: {}
 ---
 

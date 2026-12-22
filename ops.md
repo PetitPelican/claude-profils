@@ -15,9 +15,11 @@ competences:
   - osmani/skills/security-and-hardening
   - osmani/skills/test-driven-development
   - hobson/plugins/incident-response/skills/postmortem-writing
-  - hobson/plugins/payment-processing/skills/stripe-integration
   - hobson/plugins/hr-legal-compliance/skills/gdpr-data-handling
   - anthropic-travail/engineering/skills/system-design
+# Le paiement est dans `application.md` ; les requêtes et le contrôle d'un
+# chiffre, dans `donnees.md`. Le CLAUDE.md de l'agent cite celle qui va avec son
+# projet (22/12/2026).
 env: {}
 ---
 

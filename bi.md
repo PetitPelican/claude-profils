@@ -10,6 +10,10 @@ competences:
   - anthropic-travail/data/skills/validate-data
   - anthropic-travail/data/skills/data-visualization
   - anthropic-travail/data/skills/sql-queries
+  - anthropic-travail/design/skills/design-critique
+competences-atelier:
+  - competences/graphiques-choisir
+  - competences/graphiques-livrer
 ---
 
 # Profil BI — tableaux de bord et chemin des données
