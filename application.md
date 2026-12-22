@@ -24,3 +24,20 @@ competences:
 Ce complément n'ajoute aucune règle : il ne porte que des savoir-faire. Ceux
 du mobile ne valent que si le projet a une app mobile ; celui du paiement, que
 s'il encaisse.
+
+## Quel savoir-faire pour quelle tâche
+
+Avant une tâche de cette liste, ouvre le savoir-faire nommé (outil `Skill`) et
+suis-le. S'il ne s'applique pas, dis-le en une ligne, avec la raison. Tu ne
+choisis pas seul de t'en passer.
+
+| la tâche | le savoir-faire |
+|---|---|
+| construire ou modifier un écran | `frontend-ui-engineering` |
+| un écran iOS | `ios` |
+| un écran Android | `android` |
+| vérifier l'accessibilité d'un écran | `accessibility-compliance` |
+| un écran lent, un démarrage long | `performance-optimization` |
+| synthétiser des retours d'utilisateurs | `synthesize-research` |
+| regarder ce que fait la concurrence | `competitive-brief` |
+| un paiement, un abonnement | `stripe-integration` |

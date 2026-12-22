@@ -114,7 +114,6 @@ choisis pas seul de t'en passer.
 | une migration de base, retirer un ancien chemin | `deprecation-and-migration` |
 | toucher aux droits, aux secrets, à l'exposition | `security-and-hardening` |
 | ajouter journaux, mesures ou alertes | `observability-and-instrumentation` |
-| un paiement, un abonnement | `stripe-integration` |
 | des données personnelles | `gdpr-data-handling` |
 | après un incident | `postmortem-writing` |
 | chercher la cause d'un défaut | `systematic-debugging` |
