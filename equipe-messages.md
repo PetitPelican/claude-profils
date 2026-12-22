@@ -7,8 +7,7 @@ titre: Complément — écrire, pas parler (équipes QA / PO / OPS)
 
 > Cité EN PLUS de sa fiche (`qa.md`, `po.md`, `ops.md`) par les agents d'une équipe
 > en pilote. Décision de l'humain du 22/12/2026 : pilote d'une semaine sur une équipe,
-> mesuré avant et après (relevé du CTO : une correction coûte 5 à 13 tours d'agent dans
-> une équipe, 1 ou 2 pour un agent seul). Gardé, il rejoindra les trois fiches.
+> mesuré avant et après. Gardé, il rejoindra les trois fiches.
 
 ## Quand l'outil est un message à un autre agent
 
