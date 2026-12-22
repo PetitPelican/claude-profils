@@ -5,7 +5,7 @@ modele: opus[1m]
 effort: high
 classe: executants   # le travail vit dans des fichiers
 fenetre-compactage: 250000   # visée, à essayer avant de la poser
-outils: [bases en lecture]
+outils: [bases en lecture, sous-agents]
 competences:
   - superpowers/skills/systematic-debugging
   - superpowers/skills/verification-before-completion
