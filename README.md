@@ -42,6 +42,11 @@ paiement : une équipe qui construit une application), [`donnees`](donnees.md)
 de rapports ; son PO cite `bi`). L'agent les cite sur sa ligne de métier :
 « Ton métier : `~/…/claude-profils/ops.md` et `donnees.md` ».
 
+**Un complément de règles, en pilote** : [`equipe-messages`](equipe-messages.md)
+(« écrire, pas parler » entre QA, PO et OPS ; décision du 22/12/2026, pilote d'une
+semaine sur une équipe). Seul complément qui porte des règles : il n'est cité que par
+les agents de l'équipe pilote, et rejoindra `qa`, `po` et `ops` s'il est gardé.
+
 **Deux classes**, selon où vit le travail. **Exécutants** (`ops`, `po`, `dev`,
 `bi`, `designer`, `editeur`, `marketing`, `harness`) : le travail vit dans des
 fichiers, un compactage coûte peu ; fenêtre visée 250 000 jetons.
